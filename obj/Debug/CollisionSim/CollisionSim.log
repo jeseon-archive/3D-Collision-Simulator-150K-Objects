@@ -1,0 +1,15 @@
+﻿  glad.c
+  main.cpp
+LINK : warning LNK4098: 'MSVCRT' defaultlib가 다른 라이브러리와 충돌합니다. /NODEFAULTLIB:library를 사용하십시오.
+  CollisionSim.vcxproj -> C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\bin\Debug\CollisionSim.exe
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\floor.frag
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\floor.vert
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\line.frag
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\line.vert
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\object.frag
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\object.vert
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\shadow_depth.frag
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\shadow_depth.vert
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\text.frag
+  C:\Users\joojg\OneDrive\바탕 화면\기타\취업\2026년_하반기\카카오모빌리티\과제\3D 대규모 객체 충돌 시뮬레이터_이제선\2. 프로젝트\CollisionSim\src\shaders\text.vert
+  10개 파일이 복사되었습니다.

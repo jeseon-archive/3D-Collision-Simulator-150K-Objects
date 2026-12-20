@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\glad.c" />
+    <ClCompile Include="src\main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\SharedBuffer.h" />
+    <ClInclude Include="src\core\ObjectPool.h" />
+    <ClInclude Include="src\core\JobSystem.h" />
+    <ClInclude Include="src\physics\UniformGrid.h" />
+    <ClInclude Include="src\physics\PhysicsEngine.h" />
+    <ClInclude Include="src\renderer\Renderer.h" />
+    <ClInclude Include="src\camera\Camera.h" />
+    <ClInclude Include="src\input\InputManager.h" />
+    <ClInclude Include="src\renderer\ShaderUtil.h" />
+    <ClInclude Include="src\renderer\ShadowMap.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\shaders\shadow_depth.vert">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\shadow_depth.frag">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="shaders\line.vert">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\floor.vert">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\floor.frag">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\line.frag">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\line.vert">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\object.vert">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\object.frag">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\text.frag">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="src\shaders\text.vert">
+      <Filter>shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="shaders">
+      <UniqueIdentifier>{6fb55770-b712-4dcb-ad14-b92e2844e850}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
